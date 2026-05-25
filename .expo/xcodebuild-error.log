@@ -1,0 +1,3 @@
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, id:6C37C868-88B9-4071-ACD5-3B11780B7535, OS:18.0, name:iPhone SE (3rd generation) }
+{ platform:iOS Simulator, id:6C37C868-88B9-4071-ACD5-3B11780B7535, OS:18.0, name:iPhone SE (3rd generation) }
